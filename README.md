@@ -42,77 +42,20 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Twilio Studio (Visual Workflow Builder)](https://twilio.com)**  
-
-  Drag-and-drop visual communications builder for creating voice IVRs, SMS auto-responders, WhatsApp bots, and Flex contact center routing without server boilerplate.
-
-
-
-- **[Voiceflow](https://voiceflow.com)**  
-
-  Collaborative visual canvas for designing, prototyping, and deploying complex voice assistants, IVR agents, and multi-turn chat experiences.
-
-
-
-- **[Botpress](https://botpress.com)**  
-
-  Visual AI agent and conversational workflow studio supporting multi-channel deployment across webchat, WhatsApp, Telegram, Slack, and voice gateways.
-
-
-
-- **[n8n](https://n8n.io)**  
-
-  Fair-code/source-available workflow automation platform with a node-based visual editor and native integrations for Twilio, WhatsApp, Telegram, Slack, and LLMs.
-
-
-
-- **[Zapier](https://zapier.com)**  
-
-  No-code automation platform connecting thousands of cloud apps, SMS/voice APIs, email providers, and CRMs through multi-step visual triggers and actions.
-
-
-
-- **[Make (formerly Integromat)](https://make.com)**  
-
-  Visual scenario builder featuring branching logic, webhooks, and deep API modules for orchestrating real-time messaging, voice notifications, and CRM syncs.
-
-
-
-- **[Vonage AI Studio](https://vonage.com)**  
-
-  Low-code visual conversation designer for building natural-language voice, SMS, and WhatsApp virtual agents directly atop Vonage's CPaaS APIs.
-
-
-
-- **[Sinch Conversation API & Chatlayer](https://sinch.com)**  
-
-  Omnichannel messaging orchestration and no-code conversational AI builder supporting SMS, WhatsApp, RCS, Viber, and voice workflows from a single flow.
-
-
-
-- **[Five9 Studio](https://five9.com)**  
-
-  Cloud contact center visual workflow and IVR designer enabling drag-and-drop call routing, self-service voice bots, and CRM data lookups.
-
-
-
-- **[Genesys Architect](https://genesys.com)**  
-
-  Enterprise contact center flow builder for visually orchestrating inbound/outbound voice calls, digital messaging, callback queues, and bot handoffs.
-
-
-
-- **[Infobip Answers & Moments](https://infobip.com)**  
-
-  Visual chatbot and omnichannel customer engagement builder for orchestrating WhatsApp, SMS, RCS, and voice flows at global carrier scale.
-
-
-
-- **[MessageBird (Bird) Flow Builder](https://bird.com)**  
-
-  No-code visual communications workflow engine for automating voice IVRs, omnichannel inbox routing, and transactional messaging alerts.
+| Platform | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Twilio Studio (Visual Workflow Builder)](https://twilio.com)** | Drag-and-drop visual communications builder for creating voice IVRs, SMS auto-responders, WhatsApp bots, and Flex contact center routing without server boilerplate. | $0.0025/execution | 1,000 flow executions/mo free (channel usage billed separately) |
+| **[Voiceflow](https://voiceflow.com)** | Collaborative visual canvas for designing, prototyping, and deploying complex voice assistants, IVR agents, and multi-turn chat experiences. | $60/mo (Pro) | 100 one-time credits, 1 editor seat, 2 agents |
+| **[Botpress](https://botpress.com)** | Visual AI agent and conversational workflow studio supporting multi-channel deployment across webchat, WhatsApp, Telegram, Slack, and voice gateways. | $0/mo + usage ($79/mo Plus) | 100 conversations/mo, 3 seats, 3 AI agents |
+| **[n8n](https://n8n.io)** | Fair-code/source-available workflow automation platform with a node-based visual editor and native integrations for Twilio, WhatsApp, Telegram, Slack, and LLMs. | €20/mo (Starter) | 14-day free trial (1,000 executions, Pro features, no CC required); unlimited self-hosted |
+| **[Zapier](https://zapier.com)** | No-code automation platform connecting thousands of cloud apps, SMS/voice APIs, email providers, and CRMs through multi-step visual triggers and actions. | $19.99/mo (Pro) | 100 tasks/mo, 2-step Zaps only, 15-min polling |
+| **[Make (formerly Integromat)](https://make.com)** | Visual scenario builder featuring branching logic, webhooks, and deep API modules for orchestrating real-time messaging, voice notifications, and CRM syncs. | $9/mo (Core) | 1,000 credits/mo, 2 active scenarios, 15-min interval |
+| **[Vonage AI Studio](https://vonage.com)** | Low-code visual conversation designer for building natural-language voice, SMS, and WhatsApp virtual agents directly atop Vonage's CPaaS APIs. | $0/mo + API usage | Free Basic tier (50 API calls/session, ~1K emails/mo; NLU/channel usage billed) |
+| **[Sinch Conversation API & Chatlayer](https://sinch.com)** | Omnichannel messaging orchestration and no-code conversational AI builder supporting SMS, WhatsApp, RCS, Viber, and voice workflows from a single flow. | Pay-as-you-go (API) | 1,000 MAUs/mo (Sinch Chat), 50 KB AI questions/mo, 100 bot msgs |
+| **[Five9 Studio](https://five9.com)** | Cloud contact center visual workflow and IVR designer enabling drag-and-drop call routing, self-service voice bots, and CRM data lookups. | $119/user/mo (Digital) | Sales-assisted live demo / negotiated POC (no self-serve free trial) |
+| **[Genesys Architect](https://genesys.com)** | Enterprise contact center flow builder for visually orchestrating inbound/outbound voice calls, digital messaging, callback queues, and bot handoffs. | $75/user/mo (CX 1) | Sales-provisioned evaluation trial (GCX Activate, up to 10 test users, no CC required) |
+| **[Infobip Answers & Moments](https://infobip.com)** | Visual chatbot and omnichannel customer engagement builder for orchestrating WhatsApp, SMS, RCS, and voice flows at global carrier scale. | $49/mo (Moments entry) | 60-day free trial (100 test msgs/channel, no CC required) |
+| **[MessageBird (Bird) Flow Builder](https://bird.com)** | No-code visual communications workflow engine for automating voice IVRs, omnichannel inbox routing, and transactional messaging alerts. | $0.0020/run | 100 free production runs/mo (1,000 runs/mo with payment method) |
 
 
 
