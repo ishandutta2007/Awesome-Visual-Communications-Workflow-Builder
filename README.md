@@ -24,7 +24,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -36,11 +36,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 🌐 Sector Overview & Market Dynamics
 
 The global visual communications workflow builder and CPaaS orchestration market is estimated at **$25B–$35B+**, spanning cloud contact centers (CCaaS), programmable messaging APIs, and AI-native workflow automation. The sector is **moderately fragmented**: while enterprise incumbents like Twilio, Genesys, and Sinch command significant carrier-grade market share, rapid AI agent adoption has fueled fast-growing challengers (such as n8n, Botpress, and Voiceflow) alongside a thriving open-source ecosystem.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -59,7 +59,7 @@ The global visual communications workflow builder and CPaaS orchestration market
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[n8n (Self-Hosted)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Extensible, self-hostable node-based workflow automation tool with 400+ integrations, webhook triggers, and AI agent nodes for voice, SMS, and chat orchestration.
@@ -103,7 +103,7 @@ The global visual communications workflow builder and CPaaS orchestration market
 - **[Botpress (v12 Open-Source Core)](https://github.com/botpress/v12)** [![GitHub stars](https://img.shields.io/github/stars/botpress/v12?style=social&color=white)](https://github.com/botpress/v12/stargazers)  
   Self-hosted open-source conversational platform featuring a visual flow editor, built-in NLU engine, and multi-channel messaging adapters.
 
-### Additional Strong Open-Source Options
+### ⭐ Additional Strong Open-Source Options
 
 - **[React Flow (xyflow)](https://github.com/xyflow/xyflow)** [![GitHub stars](https://img.shields.io/github/stars/xyflow/xyflow?style=social&color=white)](https://github.com/xyflow/xyflow/stargazers) for building your own custom, interactive node-based visual IVR or communications workflow editor in React/Svelte.
 - **[XState](https://github.com/statelyai/xstate)** [![GitHub stars](https://img.shields.io/github/stars/statelyai/xstate?style=social&color=white)](https://github.com/statelyai/xstate/stargazers) for modeling deterministic voice IVR and chat state machines with visual statechart inspection.
@@ -116,7 +116,7 @@ The global visual communications workflow builder and CPaaS orchestration market
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -134,7 +134,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
