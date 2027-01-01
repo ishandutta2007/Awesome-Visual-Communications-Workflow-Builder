@@ -1,18 +1,12 @@
-# Awesome-Visual-Communications-Workflow-Builder
+# Awesome Visual Communications Workflow Builder
 
-## Top Visual Communications Workflow Builder Ecosystem
+## Curated Visual IVR, CPaaS Orchestration & Omnichannel Messaging Workflow Builders
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Drag-and-Drop IVR Flows, Omnichannel Messaging Automation, Visual Voice/Chat Builders & CPaaS Orchestration*  
-
+**Curated List of SaaS Platforms & Open-Source GitHub Projects**  
+*Drag-and-Drop IVR Flows, Omnichannel Messaging Automation (SMS, WhatsApp, RCS), AI Voice Agents & CPaaS Workflow Orchestration*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Visual Communications Workflow Builders**. These tools enable developers, telecom engineers, and operations teams to design, test, and deploy interactive voice response (IVR) trees, SMS/WhatsApp/RCS conversational flows, AI voice agents, and omnichannel routing pipelines via visual node-based canvases.
+This repository tracks the top **SaaS platforms** and **open-source projects** for **Visual Communications Workflow Builders**. These tools enable developers, telecom engineers, contact center architects, and operations teams to design, test, and deploy interactive voice response (IVR) trees, SMS/WhatsApp/RCS conversational flows, AI voice agents, and omnichannel routing pipelines via visual node-based canvases.
 
 
 
