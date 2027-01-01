@@ -67,54 +67,54 @@ The global visual communications workflow builder and CPaaS orchestration market
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[n8n (Self-Hosted)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (Self-Hosted)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Extensible, self-hostable node-based workflow automation tool with 400+ integrations, webhook triggers, and AI agent nodes for voice, SMS, and chat orchestration.
 
-- **[Dify](https://github.com/langgenius/dify)** [![GitHub stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
+- **[Dify](https://github.com/langgenius/dify)** [![GitHub_Stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
   Open-source LLM app development platform featuring a visual prompt/workflow studio, API endpoints, and native connectors for Slack, Discord, and telephony bridges.
 
-- **[Langflow](https://github.com/langflow-ai/langflow)** [![GitHub stars](https://img.shields.io/github/stars/langflow-ai/langflow?style=social&color=white)](https://github.com/langflow-ai/langflow/stargazers)  
+- **[Langflow](https://github.com/langflow-ai/langflow)** [![GitHub_Stars](https://img.shields.io/github/stars/langflow-ai/langflow?style=social&color=white)](https://github.com/langflow-ai/langflow/stargazers)  
   Visual framework for building multi-agent and RAG workflows with a Python-powered node canvas that exposes every flow as an API for voice and chat bots.
 
-- **[Flowise](https://github.com/FlowiseAI/Flowise)** [![GitHub stars](https://img.shields.io/github/stars/FlowiseAI/Flowise?style=social&color=white)](https://github.com/FlowiseAI/Flowise/stargazers)  
+- **[Flowise](https://github.com/FlowiseAI/Flowise)** [![GitHub_Stars](https://img.shields.io/github/stars/FlowiseAI/Flowise?style=social&color=white)](https://github.com/FlowiseAI/Flowise/stargazers)  
   Open-source drag-and-drop visual UI for building customized LLM orchestration flows, RAG pipelines, and tool-calling conversational agents.
 
-- **[Huginn](https://github.com/huginn/huginn)** [![GitHub stars](https://img.shields.io/github/stars/huginn/huginn?style=social&color=white)](https://github.com/huginn/huginn/stargazers)  
+- **[Huginn](https://github.com/huginn/huginn)** [![GitHub_Stars](https://img.shields.io/github/stars/huginn/huginn?style=social&color=white)](https://github.com/huginn/huginn/stargazers)  
   Self-hosted open-source agent system that monitors events, parses webhooks, and dispatches automated SMS, email, and Slack notifications via visual event graphs.
 
-- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub_Stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
   Open-source omnichannel customer engagement suite with automation rules, webhook bots, and unified routing across WhatsApp, SMS, email, and live chat.
 
-- **[Kestra](https://github.com/kestra-io/kestra)** [![GitHub stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
+- **[Kestra](https://github.com/kestra-io/kestra)** [![GitHub_Stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
   Event-driven open-source orchestration platform combining declarative YAML with an interactive visual topology editor for high-scale webhook and API workflows.
 
-- **[Activepieces](https://github.com/activepieces/activepieces)** [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   MIT-licensed open-source no-code automation alternative to Zapier with a clean visual builder and pieces for Twilio, Telegram, Slack, Discord, and OpenAI.
 
-- **[Node-RED](https://github.com/node-red/node-red)** [![GitHub stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
+- **[Node-RED](https://github.com/node-red/node-red)** [![GitHub_Stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
   Low-code, event-driven visual programming tool ideal for wiring together SIP/VoIP events, Twilio/MQTT webhooks, WebSockets, and custom IVR logic.
 
-- **[Rasa](https://github.com/RasaHQ/rasa)** [![GitHub stars](https://img.shields.io/github/stars/RasaHQ/rasa?style=social&color=white)](https://github.com/RasaHQ/rasa/stargazers)  
+- **[Rasa](https://github.com/RasaHQ/rasa)** [![GitHub_Stars](https://img.shields.io/github/stars/RasaHQ/rasa?style=social&color=white)](https://github.com/RasaHQ/rasa/stargazers)  
   Enterprise-grade open-source conversational AI framework for building context-aware voice and text assistants with custom NLU, dialogue policies, and action servers.
 
-- **[Windmill](https://github.com/windmill-labs/windmill)** [![GitHub stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
+- **[Windmill](https://github.com/windmill-labs/windmill)** [![GitHub_Stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
   Developer-centric open-source workflow engine and UI builder capable of turning TypeScript, Python, and Go scripts into visual communication pipelines.
 
-- **[Pipedream (Open-Source Components)](https://github.com/PipedreamHQ/pipedream)** [![GitHub stars](https://img.shields.io/github/stars/PipedreamHQ/pipedream?style=social&color=white)](https://github.com/PipedreamHQ/pipedream/stargazers)  
+- **[Pipedream (Open-Source Components)](https://github.com/PipedreamHQ/pipedream)** [![GitHub_Stars](https://img.shields.io/github/stars/PipedreamHQ/pipedream?style=social&color=white)](https://github.com/PipedreamHQ/pipedream/stargazers)  
   Open-source collection of event-driven triggers and actions for building real-time webhook and communications workflows across Slack, Twilio, and Discord.
 
-- **[Typebot](https://github.com/baptisteArno/typebot.io)** [![GitHub stars](https://img.shields.io/github/stars/baptisteArno/typebot.io?style=social&color=white)](https://github.com/baptisteArno/typebot.io/stargazers)  
+- **[Typebot](https://github.com/baptisteArno/typebot.io)** [![GitHub_Stars](https://img.shields.io/github/stars/baptisteArno/typebot.io?style=social&color=white)](https://github.com/baptisteArno/typebot.io/stargazers)  
   Powerful open-source conversational app and chatbot builder featuring a visual drag-and-drop flow editor, conditional logic, webhooks, and WhatsApp integration.
 
-- **[Botpress (v12 Open-Source Core)](https://github.com/botpress/v12)** [![GitHub stars](https://img.shields.io/github/stars/botpress/v12?style=social&color=white)](https://github.com/botpress/v12/stargazers)  
+- **[Botpress (v12 Open-Source Core)](https://github.com/botpress/v12)** [![GitHub_Stars](https://img.shields.io/github/stars/botpress/v12?style=social&color=white)](https://github.com/botpress/v12/stargazers)  
   Self-hosted open-source conversational platform featuring a visual flow editor, built-in NLU engine, and multi-channel messaging adapters.
 
 ### ⭐ Additional Strong Open-Source Options
 
-- **[React Flow (xyflow)](https://github.com/xyflow/xyflow)** [![GitHub stars](https://img.shields.io/github/stars/xyflow/xyflow?style=social&color=white)](https://github.com/xyflow/xyflow/stargazers) for building your own custom, interactive node-based visual IVR or communications workflow editor in React/Svelte.
-- **[XState](https://github.com/statelyai/xstate)** [![GitHub stars](https://img.shields.io/github/stars/statelyai/xstate?style=social&color=white)](https://github.com/statelyai/xstate/stargazers) for modeling deterministic voice IVR and chat state machines with visual statechart inspection.
-- **[Temporal](https://github.com/temporalio/temporal)** [![GitHub stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers) for durable, fault-tolerant execution of long-running omnichannel notification and call-retry workflows.
-- **[Pipecat](https://github.com/pipecat-ai/pipecat)** [![GitHub stars](https://img.shields.io/github/stars/pipecat-ai/pipecat?style=social&color=white)](https://github.com/pipecat-ai/pipecat/stargazers) for pairing visual workflow triggers with real-time, low-latency voice and multimodal AI pipelines.
+- **[React Flow (xyflow)](https://github.com/xyflow/xyflow)** [![GitHub_Stars](https://img.shields.io/github/stars/xyflow/xyflow?style=social&color=white)](https://github.com/xyflow/xyflow/stargazers) for building your own custom, interactive node-based visual IVR or communications workflow editor in React/Svelte.
+- **[XState](https://github.com/statelyai/xstate)** [![GitHub_Stars](https://img.shields.io/github/stars/statelyai/xstate?style=social&color=white)](https://github.com/statelyai/xstate/stargazers) for modeling deterministic voice IVR and chat state machines with visual statechart inspection.
+- **[Temporal](https://github.com/temporalio/temporal)** [![GitHub_Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers) for durable, fault-tolerant execution of long-running omnichannel notification and call-retry workflows.
+- **[Pipecat](https://github.com/pipecat-ai/pipecat)** [![GitHub_Stars](https://img.shields.io/github/stars/pipecat-ai/pipecat?style=social&color=white)](https://github.com/pipecat-ai/pipecat/stargazers) for pairing visual workflow triggers with real-time, low-latency voice and multimodal AI pipelines.
 
 
 
