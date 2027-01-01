@@ -1,3 +1,5 @@
+![Awesome Visual Communications Workflow Builder Banner](assets/banner.svg)
+
 # Awesome Visual Communications Workflow Builder
 
 ## Curated Visual IVR, CPaaS Orchestration & Omnichannel Messaging Workflow Builders
