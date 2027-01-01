@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global visual communications workflow builder and CPaaS orchestration market is estimated at **$25B–$35B+**, spanning cloud contact centers (CCaaS), programmable messaging APIs, and AI-native workflow automation. The sector is **moderately fragmented**: while enterprise incumbents like Twilio, Genesys, and Sinch command significant carrier-grade market share, rapid AI agent adoption has fueled fast-growing challengers (such as n8n, Botpress, and Voiceflow) alongside a thriving open-source ecosystem.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
