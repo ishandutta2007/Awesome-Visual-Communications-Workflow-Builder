@@ -151,3 +151,9 @@ Star the repo if you find it useful!
 ## 📈 Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Visual-Communications-Workflow-Builder&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Visual-Communications-Workflow-Builder&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated list of Visual Communications Workflow Builders! If you found this repository helpful, please **star, fork, and share** it with your team and community.
+
+☕ [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
