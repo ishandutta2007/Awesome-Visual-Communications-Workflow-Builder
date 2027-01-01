@@ -147,3 +147,7 @@ Star the repo if you find it useful!
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 
 - Automated voice and messaging workflows must comply with regional telecommunications and anti-spam regulations (TCPA, GDPR, TRAI DND/DLT, WhatsApp Business Policy, CTIA guidelines, etc.).
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Visual-Communications-Workflow-Builder&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Visual-Communications-Workflow-Builder&type=date&legend=top-left)
